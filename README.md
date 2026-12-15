@@ -1,84 +1,117 @@
-<!--
-Jhanvi's GitHub Profile README
--->
-
 <div align="center">
 
-JHANVI<span style="color:#58A6FF">.</span>
-Backend Engineer · Python · APIs · Data-driven Systems
+<!-- HERO -->
 
-Building reliable systems, untangling complex business logic, and making backend engineering a little less complicated.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,45:110B20,100:240B3D&height=220&section=header&text=JHANVI&fontSize=70&fontColor=C084FC&fontAlignY=40&desc=BACKEND%20SOFTWARE%20ENGINEER&descSize=17&descColor=E9D5FF&descAlignY=65" />
 
 <br/>
 
-![Email](https://img.shields.io/badge/LET'S_TALK-jhanvi13mimani%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335)
+<h3>Engineering beyond the interface.</h3>
+
+<p>
+Backend Software Engineer with <b>3+ years of experience</b> building enterprise applications, data-driven services, and backend integrations.
+</p>
+
+<p>
+I enjoy working where engineering meets complex business logic — designing thoughtful APIs, understanding how systems connect, and turning challenging requirements into reliable, maintainable solutions.
+</p>
+
+<p>
+My focus is on building backend systems that aren't just functional, but scalable, consistent, and genuinely useful.
+</p>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=header" width="100%"/>
-
-</div>
-
-01 / A little about me
-
-I'm a Backend Software Engineer with 3+ years of experience building and evolving enterprise software.
-
-Currently working on large-scale digital manufacturing systems, where my day-to-day involves backend services, API design, database architecture, integrations, and solving the kind of business problems that don't always have straightforward technical answers.
-
-I enjoy understanding how things work beneath the surface — from data models and system dependencies to the little details that make an API reliable.
-
-Outside the usual CRUD conversations, I'm particularly interested in:
-
-Designing clean, maintainable backend architectures.
-Building APIs that are reliable and intuitive to consume.
-Working with complex data models and business workflows.
-Improving system reliability, integrations, and performance.
-02 / The engineering stack
-
-Languages
-
-!Python !SQL !Java !C++
-
-Backend & APIs
-
-!Flask !SQLAlchemy !Spring Boot !REST APIs !Microservices
-
-Databases & Migrations
-
-!MySQL !Alembic !SQL
-
-Testing, DevOps & Tools
-
-!Pytest !JUnit !Git !GitHub !GitLab !Grafana !Swagger !Azure DevOps
-
-03 / GitHub activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jhanvi831&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&count_private=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhanvi831&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" />
+<img src="https://img.shields.io/badge/BASED_IN-INDIA-050505?style=flat-square&labelColor=050505&color=A855F7" />
 
 </div>
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=jhanvi831&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"/>
+<h2>✳ TECH STACK</h2>
+
+<p><b>LANGUAGES</b></p>
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp&theme=dark" />
+
+<br/>
+
+<p><b>BACKEND & DATABASES</b></p>
+
+<img src="https://skillicons.dev/icons?i=flask,spring,mysql&theme=dark" />
+<br>
+<p align="center>
+<img src="https://img.shields.io/badge/SQLAlchemy-181020?style=flat-square&logo=sqlalchemy&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Alembic-181020?style=flat-square&logo=python&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/REST_APIs-181020?style=flat-square&logo=fastapi&logoColor=C084FC" /> <br>
+<img src="https://img.shields.io/badge/Database_Modeling-181020?style=flat-square&logo=databricks&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Microservices-181020?style=flat-square&logo=buffer&logoColor=C084FC" />
+</p>
+
+<p><b>TOOLS & ENGINEERING</b></p>
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,grafana&theme=dark" />
+<br>
+<p align="center">
+<img src="https://img.shields.io/badge/Swagger-180B27?style=for-the-badge&logo=swagger&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/OpenAPI-180B27?style=for-the-badge&logo=openapiinitiative&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Jira-180B27?style=for-the-badge&logo=jira&logoColor=C084FC" /><br>
+<img src="https://img.shields.io/badge/Confluence-180B27?style=for-the-badge&logo=confluence&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Poetry-180B27?style=for-the-badge&logo=poetry&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/PowerShell-180B27?style=for-the-badge&logo=powershell&logoColor=C084FC" />
+</p>
+
+<p><b>AI & DEVELOPMENT ASSISTANTS</b></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/GitHub_Copilot-180B27?style=for-the-badge&logo=githubcopilot&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Google_AI_Studio-180B27?style=for-the-badge&logo=googlegemini&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Antigravity-180B27?style=for-the-badge&logo=google&logoColor=C084FC" />
+</p>
 
 </div>
 
-04 / A closing note
+<div align="center">
+<br>
+<h2>📊 GITHUB STATS</h2>
+<br>
+<a href="https://github.com/jhanvi831/github-readme-stats">
+<img height="195" width="49%" src="https://github-readme-stats.vercel.app/api?username=jhanvi831&custom_title=GitHub%20Stats&show_icons=true&count_private=true&theme=transparent&hide_border=true&bg_color=050505&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&ring_color=A855F7" />
+</a>
+<a href="https://github.com/jhanvi831/github-readme-stats">
+<img height="195" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhanvi831&langs_count=6&count_private=true&layout=compact&custom_title=Most%20Used%20Languages&theme=transparent&hide_border=true&bg_color=050505&title_color=C084FC&text_color=E9D5FF&card_width=400" />
+</a>
 
-Always curious. Always learning. Always looking for a better way to build things.
+<br/><br/>
 
-If you're working on something interesting, have an interesting engineering problem, or just want to talk tech:
+<a href="https://github.com/jhanvi831/github-readme-streak-stats">
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=jhanvi831&theme=transparent&hide_border=true&background=050505&stroke=38204D&ring=A855F7&fire=E879F9&currStreakLabel=C084FC&sideLabels=E9D5FF&dates=8B8299" />
+</a>
 
-Drop me an email →
+<br/><br/>
+
+Language statistics represent the composition of public repositories, not necessarily overall experience or proficiency.
+
+</div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=footer" width="100%"/>
+<h2>LET'S CONNECT</h2>
 
-Designed with curiosity & a reasonable amount of coffee.
+<p>
+Have an interesting engineering problem or just want to talk tech?
+</p>
+
+<a href="mailto:jhanvi13mimani@gmail.com">
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-050505?style=for-the-badge&logo=gmail&logoColor=C084FC&labelColor=050505&color=A855F7" />
+</a>
+
+<br/><br/>
+
+Driven by curiosity. Built on continuous learning.
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:240B3D,50:110B20,100:050505&height=95&section=footer&text=KEEP%20BUILDING&fontSize=17&fontColor=C084FC&fontAlignY=55" />
 
 </div>
