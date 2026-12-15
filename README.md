@@ -1,148 +1,84 @@
-<a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png"
-height="175px"/></a>
+<!--
+Jhanvi's GitHub Profile README
+-->
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> I am Jhanvi.</h1>
-<h3 align="center">I'm excited to be part of the Github community and to connect with other like-minded individuals who share my passion for technology. Feel free to reach out if you want to chat or collaborate on any cool projects!</h3>
+<div align="center">
 
+JHANVI<span style="color:#58A6FF">.</span>
+Backend Engineer · Python · APIs · Data-driven Systems
 
-## 🙋‍♂️ About Me
-
-- I'm working as a **Software Associate Trainee** at **NRI FinTech**.
-
-<!-- - I’m currently working on developing my **skills** as an aspiring **software engineer**. -->
-
-<!-- - 🌱 I’m currently learning **Full Stack Development in Java** -->
-
-- 👯 I’m looking to collaborate on **OpenSource Projects**
-
-<!-- - 👨‍💻 All of my projects are available at **[My Portfolio](https://......com)** -->
-
-- 📫 Reach me at my mail: **jhanvi13mimani@gmail.com**
-
-## 🚀 Languages and Tools:
-
-<p align="left"> 
-    
-<a href="http://www.cplusplus.com/" target="_blank"> 
-    <img src="https://tse1.mm.bing.net/th?id=OIP.aL5DlB-SN-ao86qbUCO7oAHaHa&pid=Api&P=0&w=300&h=300" alt="C++" width="48" height="48"/> 
-    </a>
-    
-<a href="https://www.java.com" target="_blank"> 
-<img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Java" width:"48" height:"48"/> 
-    </a>
-    
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
-        <img src="https://img.icons8.com/color/48/000000/javascript.png"  width:"48" height:"48"/> 
-</a> 
-    
-<a href="https://www.w3.org/html/" target="_blank"> 
-        <img src="https://img.icons8.com/color/48/000000/html-5.png"  width:"48" height:"48"/> 
-</a> 
-    
-<a href="https://www.w3schools.com/css/" target="_blank"> 
-    <img src="https://img.icons8.com/color/48/000000/css3.png"  width:"48" height:"48"/> 
-    </a> 
-
-<a href="https://www.python.org" target="_blank"> 
-    <img src="https://img.icons8.com/color/48/000000/python.png"  width:"48" height:"48"/> 
-    </a>
-    
-<a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank">
-    <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"  width:"48" height:"48"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank">
-    <img src="https://img.icons8.com/color/48/000000/git.png"  width:"48" height:"48"/>
-</a> 
-
-<a href="https://numpy.org/" target="_blank">
-     <img src="https://user-images.githubusercontent.com/50221806/86498222-c4c12800-bd39-11ea-9709-160ad4ba63e1.png" width="48" height="48"/>
-</a>
-    
-    
-<a href="" target="_blank">
-    <img src="https://www.bgp4.com/wp-content/uploads/2019/08/Scikit_learn_logo_small.svg_-840x452.png" width="65" height="48" alt="scikit-learn"/>
-</a>
-    
-<a href="" target="_blank">
-    <img src="https://i2.wp.com/opensourceforu.com/wp-content/uploads/2017/01/Illustration-2D-Plotting.jpg" width=46 height=46 alt="Matplotlib"/>
-</a>
-   
-<a href="https://www.selenium.dev/" target="_blank">
-    <img src="https://blog.knoldus.com/wp-content/uploads/2021/03/selenium.png" width=50 height=46 padding=1px alt="Selenium"/>
-</a>
- 
-<a href="https://junit.org/junit5/" target="_blank">
-    <img src="https://www.talentica.com/wp-content/uploads/2019/08/junit5-1.png" width=50 height=46 padding="1px" alt="JUnit5"/>
-</a>
-    
-<a href="https://assertj.github.io/doc/" target="_blank">
-    <img src="https://th.bing.com/th/id/OIP.aryK9mLPmDjV9ZDO2gbGxAHaEK?pid=ImgDet&rs=1" width=52 height=46 padding=2px alt="AssertJ"/>
- </a>
-    
-<a href="https://site.mockito.org/" target="_blank">
-    <img src="https://i0.wp.com/www.michael-albrecht.de/wp-content/uploads/2015/03/mockito_logo.jpg?ssl=1" width=54 height=46 padding=2px alt="Mockito"/>
-</a>
-    
-<a href="https://maven.apache.org/" target="_blank">
-<img src="https://egkatzioura.files.wordpress.com/2020/05/maven.logo_.png" width=56 height=46 padding=2px alt="Maven"/>
-</a>
-    
-<a href="https://spring.io/projects/spring-boot/" target="_blank"> 
-<img src="https://th.bing.com/th/id/OIP.WrM6x2H4ncsz9_dfVSghhQHaD4?pid=ImgDet&rs=1" width=52 height=46 alt="SpringBoot"/>
-</a>
-    
-<a href="https://spring.io/projects/spring-data-jpa" target="_blank">
-<img src="https://th.bing.com/th/id/OIP.t5X2iGW94-YyizZDT3EhPAHaE7?pid=ImgDet&rs=1" width=46 height=46 padding=2px alt="Spring JPA"/>
-</a>
-    
-<a href="https://spring.io/projects/spring-security" target="_blank">
-<img src="https://th.bing.com/th/id/OIP.3jPSO8IO9r0k0QTnvrTo_QHaEK?pid=ImgDet&rs=1" width=52 height=46 alt="Spring Security"/>
-</a>
-    
-<a href="https://gitlab.com/gitlab-com" target="_blank">
-<img src="https://th.bing.com/th/id/OIP.88jNCVrdsxqSBYwSG4eqjAHaFJ?pid=ImgDet&rs=1" width=48 height=46 alt="Gitlab"/>
-</a>
-
-<a href="https://tomcat.apache.org/" target="_blank">
-<img src="https://logos-download.com/wp-content/uploads/2018/09/Apache_Tomcat_Logo.png" width=46 height=46/>
-</a>
-    
-</p>
-
-<p align="center">
-    <a href="https://github.com/jhanvi831/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Jhanvi's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=jhanvi831&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
-</p>
-
-## 📊 My Github Stats
-
-  <br/>
-    <a href="https://github.com/jhanvi831/github-readme-stats"><img alt="Jhanvi's Github Stats" src="https://github-readme-stats.vercel.app/api?username=jhanvi831&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <a href="https://github.com/jhanvi831/github-readme-stats"><img alt="Jhanvi's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhanvi831&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-
+Building reliable systems, untangling complex business logic, and making backend engineering a little less complicated.
 
 <br/>
+
+![Email](https://img.shields.io/badge/LET'S_TALK-jhanvi13mimani%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335)
+
 <br/>
 
-<!-- <a href="https://github.com/jhanvi831/github-readme-activity-graph"><img alt="Jhanvi's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=jhanvi831&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a> -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=header" width="100%"/>
 
-<br/>
-<br/>
+</div>
 
-## Connect with me:
-<p align="left">
+01 / A little about me
 
-<a href = "https://www.linkedin.com/in/jhanvi-mimani-70854a191/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-<a href = "https://twitter.com/me_rCY_10"><img src="https://img.icons8.com/fluent/48/000000/twitter.png"/></a>
-<a href = "https://www.instagram.com/separatist.mercy/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-</p>
+I'm a Backend Software Engineer with 3+ years of experience building and evolving enterprise software.
 
-## ❤ Views and Followers
-<a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=jhanvi831">
-</a>
-<a href="https://github.com/jhanvi831?tab=followers"><img src="https://img.shields.io/github/followers/jhanvi831?label=Followers&style=social" alt="GitHub Badge"></a>
+Currently working on large-scale digital manufacturing systems, where my day-to-day involves backend services, API design, database architecture, integrations, and solving the kind of business problems that don't always have straightforward technical answers.
+
+I enjoy understanding how things work beneath the surface — from data models and system dependencies to the little details that make an API reliable.
+
+Outside the usual CRUD conversations, I'm particularly interested in:
+
+Designing clean, maintainable backend architectures.
+Building APIs that are reliable and intuitive to consume.
+Working with complex data models and business workflows.
+Improving system reliability, integrations, and performance.
+02 / The engineering stack
+
+Languages
+
+!Python !SQL !Java !C++
+
+Backend & APIs
+
+!Flask !SQLAlchemy !Spring Boot !REST APIs !Microservices
+
+Databases & Migrations
+
+!MySQL !Alembic !SQL
+
+Testing, DevOps & Tools
+
+!Pytest !JUnit !Git !GitHub !GitLab !Grafana !Swagger !Azure DevOps
+
+03 / GitHub activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jhanvi831&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhanvi831&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" />
+
+</div>
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=jhanvi831&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"/>
+
+</div>
+
+04 / A closing note
+
+Always curious. Always learning. Always looking for a better way to build things.
+
+If you're working on something interesting, have an interesting engineering problem, or just want to talk tech:
+
+Drop me an email →
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=footer" width="100%"/>
+
+Designed with curiosity & a reasonable amount of coffee.
+
+</div>
